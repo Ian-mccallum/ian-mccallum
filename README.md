@@ -1,29 +1,25 @@
-# Ian McCallum
 
+# Ian McCallum
 <img src="https://www.ianmccallum.com/images/seniorheadshot.jpg" alt="Ian McCallum" width="160" />
 
-Founder of [Beat the Clock](https://www.beatyourclock.com/) and the engineer behind **Clockwork**, software for home-service teams.
+**Founder & AI engineer · Finance + Data Science @ UIUC**
 
-I'm from Naperville, Illinois, and study Finance and Data Science at the University of Illinois Urbana-Champaign's Gies College of Business. I work across software, business, and design: understanding a problem, building something useful, and improving it through real use.
+I started coding at 10, building whatever I could get to run in a browser. Today, I build AI-powered software, run a business, and study how technology can solve real commercial problems.
 
 ## What I'm building
 
-**[Clockwork](https://www.ianmccallum.com/portfolio/clockwork)** is my main focus. I design and build the product through Beat the Clock, with an initial focus on residential HVAC service and repair. The current application supports lead intake, follow-ups, and quote and invoice workflows. It combines human-reviewed drafts with configured automatic messages; the deeper residential service workflow is still in development.
+- **[Patchwork](https://devpost.com/software/patchwork-s32ydq)** — AI-powered product development research. We study what customers build, modify and buy to uncover opportunities manufacturers might otherwise miss. First place at the 2026 Kearney PERLab x Velocity AI Hackathon.
+- **[Beat the Clock](https://beatyourclock.com)** — My software and AI consulting business. I build custom software, websites and AI infrastructure that businesses can actually use, including work for Fortivus Academy, Imanol VillaGomez and Unravel & Uplift.
+- **Personal AI systems** — Experimenting with agent orchestration, persistent context, knowledge systems and ways to make autonomous software more reliable.
 
-I'm especially interested in AI systems with clear boundaries: visible actions, review where it matters, and failures people can understand and recover from.
+## What interests me
 
-## Selected work
+Agentic AI · Software architecture · Context engineering · Product development · Entrepreneurship · Finance
 
-- **[Luminate](https://www.ianmccallum.com/portfolio/luminate):** I led development of the e-commerce website that earned first place in the Midwest regional and national Virtual Enterprise International website competitions.
-- **[Client websites](https://www.ianmccallum.com/portfolio):** Custom sites for businesses and creatives, including Imanol VillaGomez, Fortivus Academy, TMM Photography, and Nics Marketing.
-- **[Writing](https://www.ianmccallum.com/):** Notes and case studies on building software, practical AI, and the decisions behind my projects.
+I care about building software that people can trust when real decisions and money are involved.
 
-## Tools and interests
+## Outside of coding
 
-Python · TypeScript · JavaScript · React · Astro · LLM integrations · Product design
+I've seen 75+ artists live. I also enjoy photography, urban exploration, MMA and getting lost in the streets of Chicago with my camera.
 
-Outside software: photography, video, soccer, weightlifting, and fishing.
-
-## Find me
-
-[Website](https://www.ianmccallum.com/) · [About me](https://www.ianmccallum.com/about) · [LinkedIn](https://www.linkedin.com/in/mccallumian) · [Get in touch](https://www.ianmccallum.com/contact)
+[Personal website](https://ianmccallum.com) · [LinkedIn](https://www.linkedin.com/in/mccallumian) · [Portfolio](https://www.ianmccallum.com/portfolio)
